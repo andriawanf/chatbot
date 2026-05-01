@@ -1,0 +1,8 @@
+streamlit>=1.50
+langchain>=1.0
+langchain-google-genai>=4.0
+langchain-groq>=1.0
+langchain-community>=0.3
+langgraph>=1.0
+faiss-cpu>=1.8
+pandas>=2.0
